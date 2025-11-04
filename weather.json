@@ -1,0 +1,26 @@
+[
+  {
+    "city": "Bengaluru",
+    "temperature": 28,
+    "condition": "Partly Cloudy",
+    "humidity": 65
+  },
+  {
+    "city": "Mumbai",
+    "temperature": 31,
+    "condition": "Humid and Sunny",
+    "humidity": 80
+  },
+  {
+    "city": "Delhi",
+    "temperature": 26,
+    "condition": "Hazy",
+    "humidity": 55
+  },
+  {
+    "city": "Chennai",
+    "temperature": 32,
+    "condition": "Hot and Dry",
+    "humidity": 70
+  }
+]
